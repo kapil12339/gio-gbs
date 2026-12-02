@@ -79,8 +79,8 @@ def _get_float_setting(name: str, default: float) -> float:
 
 
 SHAREPOINT_HOST = "mckessoncorp.sharepoint.com"
-SHAREPOINT_SITE_PATH = "/sites/GRPGIOUSECASE"
-SHAREPOINT_FOLDER = "mixed files"
+SHAREPOINT_SITE_PATH = "/sites/GRPEnvironmentalResponsibility"
+SHAREPOINT_FOLDER = "General/Green Building Standards/GBS AI Agent Reference Files/AgentFiles"
 OUTPUT_FILE_PREFIX = "buildings_with_walkscore"
 
 TENANT_ID = os.environ["Tenant_ID"]
